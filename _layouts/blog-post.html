@@ -1,0 +1,11 @@
+---
+layout: personal
+---
+
+<article class="intro blog-article" aria-labelledby="post-title">
+  <h1 id="post-title">{{ page.title | escape }}</h1>
+  <time class="blog-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+  <div class="blog-content">
+    {{ content }}
+  </div>
+</article>
