@@ -4,6 +4,10 @@ collection: publications
 permalink: /publication/follow-your-click
 date: 2025-12-28
 venue: "AAAI Conference on Artificial Intelligence (AAAI)"
+short_venue: "AAAI 2025"
+authors: 'Y. Ma*, Y. He*, H. Wang, A. Wang, L. Shen, C. Qi, <strong class="me">Jixuan Ying</strong>, C. Cai, Z. Li, H.-Y. Shum, W. Liu, Q. Chen'
+paperurl: "https://ojs.aaai.org/index.php/AAAI/article/download/32643/34798"
+projecturl: "https://follow-your-click.github.io/"
 category: conferences
 status: "accepted"
 citation: 'Yue Ma*, Y. He*, H. Wang, A. Wang, L. Shen, C. Qi, <b><u>Jixuan Ying</u></b>, C. Cai, Z. Li, H.-Y. Shum, W. Liu, Q. Chen. "Follow-Your-Click: Open-domain Regional Image Animation via Motion Prompts." AAAI 2025.'
