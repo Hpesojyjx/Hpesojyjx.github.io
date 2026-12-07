@@ -6,6 +6,7 @@
   {% assign featured_publication_slugs = 'intersketch,linear-differential-vit,infopro' | split: ',' %}
   {% for publication in site.publications reversed %}
     {% assign slug = publication.url | split: '/' | last %}
+    {% if slug == 'follow-your-click' %}{% continue %}{% endif %}
     {% unless featured_publication_slugs contains slug %}
       {% assign extra_publications = extra_publications | push: publication %}
       {% assign year = publication.date | date: '%Y' %}
